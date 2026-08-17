@@ -26,3 +26,24 @@ Calculation history
 Variable and function listing
 Error handling
 Interactive command-line interface
+Learning Outcomes
+This project helps demonstrate:
+Python programming
+Classes and objects
+Regular expressions
+Stack data structures
+Algorithms
+Operator precedence
+Expression parsing
+Functions and variables
+Exception handling
+CLI application development
+Future Improvements
+Graphical user interface
+Unit conversion
+Multiple-argument functions
+Advanced mathematical operations
+Expression autocomplete
+Persistent history
+Better syntax suggestions
+Support for comparison and logical operators
